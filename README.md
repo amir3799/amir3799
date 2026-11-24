@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @amir3799 (you can call me Amir!)
-- 👀 I’m interested in front end development (currently using ReactJS library but currently learning some other web development frameworks)
-- 🌱 I’m currently learning more on ReactJS and some of back-end development frameworks like Node JS / Express JS
+- 👀 A fullstack web developer focusing on React, Node.js and MySQL.
+- 🌱 I’m currently learning more on other backend frameworks such as ASP.NET Web API.
 - 📫 For any inquiries, you can send me email at 'amirfadil3799@gmail.com'
 
 <!---
